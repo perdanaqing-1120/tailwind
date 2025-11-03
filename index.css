@@ -1,0 +1,14 @@
+.promo {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+}
+
+.header {
+    margin-top: 50px;
+}
+
+.Wishlist:hover {
+    background-color: red;
+}
